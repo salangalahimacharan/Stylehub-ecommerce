@@ -1,5 +1,7 @@
 # FashionAura — Premium Clothing Store Business Website
 
+Live Project : https://salangalahimacharan.github.io/Stylehub-ecommerce/
+
 > **Redefining Contemporary Elegance**  
 > A production-ready, ultra-modern, responsive 3-page business website built using pure **HTML5, CSS3, Vanilla JavaScript**, and integrated with **Google Sheets & Email Automation via Google Apps Script**.
 
