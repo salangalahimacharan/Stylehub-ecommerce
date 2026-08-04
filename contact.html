@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Contact Us | FashionAura Customer Support & Outlets</title>
+  <meta name="description" content="Get in touch with FashionAura. Contact our customer care team, visit our global stores, or send an inquiry via our Google Sheets integrated contact form.">
+  <meta name="keywords" content="contact fashionaura, customer support, store location, luxury clothing assistance, fashion inquiry">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='30' fill='%237B68EE'/><text x='50%' y='68%' font-size='60' font-weight='bold' text-anchor='middle' fill='white'>FA</text></svg>">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Announcement Bar -->
+  <div class="top-announcement">
+    <span><i class="fas fa-headset"></i> 24/7 Dedicated Client Concierge & Personal Stylist Consultation</span>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-crown"></i></div>
+        <span>Fashion<span class="gradient-text">Aura</span></span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="collections.html" class="nav-action-btn" title="Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge-count wishlist-badge">0</span>
+        </a>
+
+        <button class="nav-action-btn" title="Shopping Bag" onclick="openCartDrawer()">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge-count cart-badge">0</span>
+        </button>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+      <h1>Contact Client Concierge</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:0.75rem;"></i>
+        <span>Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Main Section -->
+  <section class="contact-section">
+    <div class="container contact-grid">
+      
+      <!-- Left Column: Business Info & Interactive Map -->
+      <div class="contact-left reveal reveal-left">
+        <div class="contact-info-card">
+          <span class="section-tag" style="margin-bottom:20px;"><i class="fas fa-building"></i> Store Outlets</span>
+          <h2 style="font-size: 1.8rem; margin-bottom: 24px;">Visit Our Outlets or Reach Out</h2>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div class="info-text">
+              <h4>Phone Support</h4>
+              <p>+1 (800) 555-AURA (2872)</p>
+              <p>+1 (212) 555-0199 (Headquarters)</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><div class="info-icon"><i class="fas fa-envelope"></i></div></div>
+            <div class="info-text">
+              <h4>Email Inquiries</h4>
+              <p>support@fashionaura.com</p>
+              <p>concierge@fashionaura.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+            <div class="info-text">
+              <h4>Global Flagship Outlet</h4>
+              <p>742 5th Avenue, Fashion District</p>
+              <p>New York, NY 10019, United States</p>
+            </div>
+          </div>
+
+          <div class="info-item" style="margin-bottom:0;">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div class="info-text">
+              <h4>Business Hours</h4>
+              <p>Mon - Sat: 9:00 AM - 9:00 PM EST</p>
+              <p>Sunday: 10:00 AM - 6:00 PM EST</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Visual Component -->
+        <div style="margin-top: 30px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--border-light); position: relative; height: 260px;">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215707164115!2d-73.97405292342375!3d40.75734897138676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258fe0a08e1a5%3A0xe54e61d8c11516f8!2s5th%20Ave%2C%20New%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Form -->
+      <div class="contact-right reveal reveal-right">
+        <div class="contact-form-card">
+          <span class="section-tag"><i class="fas fa-paper-plane"></i> Send A Message</span>
+          <h2 style="font-size: 1.8rem; margin-top:8px; margin-bottom: 8px;">Direct Message to Management</h2>
+          <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:28px;">
+            Submissions directly sync into our database Google Sheet for immediate response.
+          </p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name <span style="color:#E53E3E;">*</span></label>
+              <input type="text" id="name" class="form-control" placeholder="e.g. Eleanor Vance" required />
+              <div class="form-error">Please enter a valid name.</div>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div class="form-group">
+                <label for="email">Email Address <span style="color:#E53E3E;">*</span></label>
+                <input type="email" id="email" class="form-control" placeholder="eleanor@example.com" required />
+                <div class="form-error">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="mobile">Mobile Number <span style="color:#E53E3E;">*</span></label>
+                <input type="tel" id="mobile" class="form-control" placeholder="+1 (555) 019-2831" required />
+                <div class="form-error">Please enter a valid phone number.</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Delivery / Business Address <span style="color:#E53E3E;">*</span></label>
+              <input type="text" id="address" class="form-control" placeholder="123 Luxury Blvd, Suite 400" required />
+              <div class="form-error">Please enter your address.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message / Request <span style="color:#E53E3E;">*</span></label>
+              <textarea id="message" class="form-control" rows="4" placeholder="How can our personal stylists assist you today?" required></textarea>
+              <div class="form-error">Please enter a message (at least 10 chars).</div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-btn" style="flex:1;">
+                <span class="btn-text"><i class="fas fa-paper-plane"></i> Submit Message</span>
+                <span class="btn-spinner" style="display:none;"><span class="spinner"></span> Sending...</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="reset-btn">
+                <i class="fas fa-rotate-left"></i> Reset
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box reveal reveal-zoom">
+        <span class="section-tag"><i class="fas fa-sparkles"></i> VIP Club</span>
+        <h2 style="font-size: 2.2rem; margin: 10px 0;">Join the FashionAura Circle</h2>
+        <p style="color: var(--text-muted);">Receive personal styling recommendations and private event invitations.</p>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Welcome to the VIP Circle!', 'success'); this.reset();">
+          <input type="email" placeholder="Enter your email address..." required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-crown"></i></div>
+            <span>Fashion<span class="gradient-text">Aura</span></span>
+          </a>
+          <p>Redefining contemporary fashion with sustainable materials, modern cuts, and timeless luxury craftsmanship.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="collections.html?cat=women">Women's Wear</a>
+            <a href="collections.html?cat=men">Men's Apparel</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support & Policy</h4>
+          <div class="footer-links">
+            <a href="#">Size Guide</a>
+            <a href="#">Shipping & Delivery</a>
+            <a href="#">Returns & Exchanges</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Store Outlets</h4>
+          <div class="footer-links">
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> 5th Avenue, New York</p>
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> Regent Street, London</p>
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> Champs-Élysées, Paris</p>
+            <p><i class="fas fa-phone" style="color:var(--accent-purple); margin-right:6px;"></i> +1 (800) 555-AURA</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FashionAura Co. All Rights Reserved. Designed with passion for luxury fashion.</p>
+        <div style="display:flex; gap:16px;">
+          <i class="fab fa-cc-visa" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-mastercard" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-apple-pay" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-paypal" style="font-size:1.5rem;"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions">
+    <a href="https://wa.me/15550199283" target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+18005552872" class="float-btn float-call" title="Call Us Now">
+      <i class="fas fa-phone"></i>
+    </a>
+    <button class="float-btn float-top" title="Back to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag" style="color:var(--accent-purple); margin-right:8px;"></i> Shopping Bag</h3>
+      <button onclick="closeCartDrawer()" style="font-size:1.2rem;"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container"></div>
+    <div class="cart-footer">
+      <div style="display:flex; justify-content:space-between; margin-bottom:16px; font-weight:700; font-size:1.1rem;">
+        <span>Subtotal:</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="showToast('Proceeding to Checkout Secure Gateway...', 'info');">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- Success Modal Popup -->
+  <div class="modal-overlay" id="contact-success-modal">
+    <div class="modal-card" style="max-width: 500px; text-align:center; padding:40px 30px;">
+      <div style="width:70px; height:70px; border-radius:50%; background:var(--bg-lavender); color:var(--accent-purple); display:flex; align-items:center; justify-content:center; font-size:2.2rem; margin:0 auto 20px auto;">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h2 style="font-size:1.8rem; margin-bottom:10px;">Thank You, <span class="user-name-span">Guest</span>!</h2>
+      <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:24px; line-height:1.6;">
+        Your inquiry has been successfully transmitted and logged into our Google Sheet database. Our dedicated team will get back to you within 24 hours.
+      </p>
+      <button class="btn btn-primary" style="width:100%;" onclick="closeSuccessModal()">
+        Continue Shopping
+      </button>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-backdrop" onclick="closeCartDrawer(); closeSuccessModal();"></div>
+
+  <!-- JS Files -->
+  <script src="js/app.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

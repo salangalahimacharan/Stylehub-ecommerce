@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Full Fashion Collections | FashionAura Luxury Apparel</title>
+  <meta name="description" content="Explore FashionAura's full catalog of 24+ luxury clothing items for Men, Women, Kids, and Accessories. Filter by category, price, and seasonal trends.">
+  <meta name="keywords" content="clothing store, fashion collection, men jackets, silk dresses, kids clothing, luxury accessories, fashion catalogue">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='30' fill='%237B68EE'/><text x='50%' y='68%' font-size='60' font-weight='bold' text-anchor='middle' fill='white'>FA</text></svg>">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Announcement Bar -->
+  <div class="top-announcement">
+    <span><i class="fas fa-sparkles"></i> Free Express Shipping on all global orders over $150</span>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-crown"></i></div>
+        <span>Fashion<span class="gradient-text">Aura</span></span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link active">Collections</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="collections.html" class="nav-action-btn" title="Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge-count wishlist-badge">0</span>
+        </a>
+
+        <button class="nav-action-btn" title="Shopping Bag" onclick="openCartDrawer()">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge-count cart-badge">0</span>
+        </button>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag"><i class="fas fa-layer-group"></i> Catalog 2026</span>
+      <h1>Our Complete Collection</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:0.75rem;"></i>
+        <span>Collections</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Catalog Section -->
+  <section class="products-section" style="padding: 60px 0 100px 0;">
+    <div class="container">
+      
+      <!-- Filter & Search Toolbar -->
+      <div class="filter-toolbar reveal reveal-up">
+        <div class="filter-buttons" id="category-filter-container">
+          <button class="filter-btn active" data-filter="all">All (24)</button>
+          <button class="filter-btn" data-filter="men">Men</button>
+          <button class="filter-btn" data-filter="women">Women</button>
+          <button class="filter-btn" data-filter="kids">Kids</button>
+          <button class="filter-btn" data-filter="Winter">Winter</button>
+          <button class="filter-btn" data-filter="Summer">Summer</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+
+        <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+          <input type="text" id="catalog-search" placeholder="Search apparel..." class="form-control" style="width:200px; padding:8px 16px; border-radius:50px;" />
+          
+          <select id="sort-select" class="sort-select">
+            <option value="default">Sort by: Featured</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Product Grid (24 Items) -->
+      <div class="products-grid" id="catalog-products-grid">
+        <!-- Rendered dynamically via JS -->
+      </div>
+
+      <!-- Pagination Design -->
+      <div class="pagination reveal reveal-up">
+        <button class="page-link active">1</button>
+        <button class="page-link">2</button>
+        <button class="page-link">3</button>
+        <button class="page-link" style="width:auto; padding:0 20px; border-radius:50px;">Next <i class="fas fa-chevron-right"></i></button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box reveal reveal-zoom">
+        <span class="section-tag"><i class="fas fa-tags"></i> Exclusive Offers</span>
+        <h2 style="font-size: 2.2rem; margin: 10px 0;">Never Miss a Seasonal Drop</h2>
+        <p style="color: var(--text-muted);">Subscribe to get early access to limited edition drops & secret clearance sales.</p>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to VIP Newsletter!', 'success'); this.reset();">
+          <input type="email" placeholder="Enter your email address..." required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-crown"></i></div>
+            <span>Fashion<span class="gradient-text">Aura</span></span>
+          </a>
+          <p>Redefining contemporary fashion with sustainable materials, modern cuts, and timeless luxury craftsmanship.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="collections.html?cat=women">Women's Wear</a>
+            <a href="collections.html?cat=men">Men's Apparel</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support & Policy</h4>
+          <div class="footer-links">
+            <a href="#">Size Guide</a>
+            <a href="#">Shipping & Delivery</a>
+            <a href="#">Returns & Exchanges</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Store Outlets</h4>
+          <div class="footer-links">
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> 5th Avenue, New York</p>
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> Regent Street, London</p>
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> Champs-Élysées, Paris</p>
+            <p><i class="fas fa-phone" style="color:var(--accent-purple); margin-right:6px;"></i> +1 (800) 555-AURA</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FashionAura Co. All Rights Reserved. Designed with passion for luxury fashion.</p>
+        <div style="display:flex; gap:16px;">
+          <i class="fab fa-cc-visa" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-mastercard" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-apple-pay" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-paypal" style="font-size:1.5rem;"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <a href="https://wa.me/15550199283" target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+18005552872" class="float-btn float-call" title="Call Us Now">
+      <i class="fas fa-phone"></i>
+    </a>
+    <button class="float-btn float-top" title="Back to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag" style="color:var(--accent-purple); margin-right:8px;"></i> Shopping Bag</h3>
+      <button onclick="closeCartDrawer()" style="font-size:1.2rem;"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container"></div>
+    <div class="cart-footer">
+      <div style="display:flex; justify-content:space-between; margin-bottom:16px; font-weight:700; font-size:1.1rem;">
+        <span>Subtotal:</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="showToast('Proceeding to Checkout Secure Gateway...', 'info');">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="quick-view-modal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeQuickView()"><i class="fas fa-times"></i></button>
+      <div id="quick-view-content"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-backdrop" onclick="closeCartDrawer(); closeQuickView();"></div>
+
+  <!-- JS Files -->
+  <script src="js/app.js"></script>
+  <script src="js/animation.js"></script>
+
+  <!-- Catalog Filtering & Rendering Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('catalog-products-grid');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const searchInput = document.getElementById('catalog-search');
+      const sortSelect = document.getElementById('sort-select');
+
+      let currentFilter = 'all';
+      let searchQuery = '';
+      let currentSort = 'default';
+
+      // Check URL parameters for category filter e.g. ?cat=men
+      const urlParams = new URLSearchParams(window.location.search);
+      const catParam = urlParams.get('cat');
+      if (catParam) {
+        currentFilter = catParam.toLowerCase();
+        filterBtns.forEach(btn => {
+          if (btn.getAttribute('data-filter') === currentFilter) {
+            btn.classList.add('active');
+          } else {
+            btn.classList.remove('active');
+          }
+        });
+      }
+
+      function renderCatalog() {
+        let filtered = PRODUCTS_DATA.filter(product => {
+          const matchCat = (currentFilter === 'all') || 
+                           (product.category.toLowerCase() === currentFilter) ||
+                           (product.tag.toLowerCase().includes(currentFilter.toLowerCase()));
+          const matchSearch = product.name.toLowerCase().includes(searchQuery) ||
+                              product.category.toLowerCase().includes(searchQuery) ||
+                              product.description.toLowerCase().includes(searchQuery);
+          return matchCat && matchSearch;
+        });
+
+        // Sorting
+        if (currentSort === 'low-high') {
+          filtered.sort((a, b) => a.price - b.price);
+        } else if (currentSort === 'high-low') {
+          filtered.sort((a, b) => b.price - a.price);
+        } else if (currentSort === 'rating') {
+          filtered.sort((a, b) => b.rating - a.rating);
+        }
+
+        if (filtered.length === 0) {
+          grid.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align:center; padding: 60px 20px;">
+              <i class="fas fa-search" style="font-size:3rem; color:var(--text-light); margin-bottom:16px;"></i>
+              <h3>No products found</h3>
+              <p style="color:var(--text-muted);">Try adjusting your category filter or search query.</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = filtered.map(p => createProductCardHTML(p)).join('');
+
+        // Trigger reveal observer for newly inserted elements
+        const newReveals = grid.querySelectorAll('.reveal');
+        newReveals.forEach(el => el.classList.add('active'));
+      }
+
+      // Filter Button Click Listener
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentFilter = btn.getAttribute('data-filter');
+          renderCatalog();
+        });
+      });
+
+      // Search Input Listener
+      searchInput?.addEventListener('input', (e) => {
+        searchQuery = e.target.value.toLowerCase().trim();
+        renderCatalog();
+      });
+
+      // Sort Listener
+      sortSelect?.addEventListener('change', (e) => {
+        currentSort = e.target.value;
+        renderCatalog();
+      });
+
+      // Initial Render
+      renderCatalog();
+    });
+  </script>
+</body>
+</html>

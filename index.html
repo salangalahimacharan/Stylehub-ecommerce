@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>FashionAura | Redefining Contemporary Elegance & Premium Clothing</title>
+  <meta name="description" content="Discover FashionAura's luxury clothing collections for Men, Women & Kids. Premium fabrics, modern tailoring, and timeless style with free worldwide shipping.">
+  <meta name="keywords" content="fashion, luxury clothing, apparel, men fashion, women fashion, kids wear, accessories, designer clothes, FashionAura">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FashionAura | Redefining Contemporary Elegance">
+  <meta property="og:description" content="Explore our luxury fashion collections with sustainable materials, modern cuts, and premium design aesthetics.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FashionAura | Redefining Contemporary Elegance">
+  <meta name="twitter:description" content="Explore our luxury fashion collections with sustainable materials, modern cuts, and premium design aesthetics.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='30' fill='%237B68EE'/><text x='50%' y='68%' font-size='60' font-weight='bold' text-anchor='middle' fill='white'>FA</text></svg>">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress"></div>
+
+  <!-- Announcement Bar -->
+  <div class="top-announcement">
+    <span><i class="fas fa-sparkles"></i> Summer Gala Sale: Enjoy up to 40% OFF with code <strong>AURA40</strong></span>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-crown"></i></div>
+        <span>Fashion<span class="gradient-text">Aura</span></span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="nav-action-btn" title="Search Products" onclick="openSearchModal()">
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <a href="collections.html" class="nav-action-btn" title="Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge-count wishlist-badge">0</span>
+        </a>
+
+        <button class="nav-action-btn" title="Shopping Bag" onclick="openCartDrawer()">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge-count cart-badge">0</span>
+        </button>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal reveal-left">
+        <span class="section-tag"><i class="fas fa-fire"></i> New Season 2026 Collection</span>
+        <h1>Redefining <span class="gradient-text">Contemporary</span> Elegance</h1>
+        <p>Elevate your everyday wardrobe with our curated luxury apparel. Crafted from sustainable organic fabrics with precision tailoring.</p>
+        
+        <div class="hero-btns">
+          <a href="collections.html" class="btn btn-primary">
+            <i class="fas fa-shopping-bag"></i> Shop Now
+          </a>
+          <a href="collections.html" class="btn btn-glass">
+            <i class="fas fa-compass"></i> Explore Collection
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-right">
+        <div class="hero-image-card hover-glow">
+          <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=1000&q=80" alt="Luxury Fashion Lookbook" />
+          
+          <div class="hero-badge-float">
+            <div class="hero-badge-icon"><i class="fas fa-star"></i></div>
+            <div class="hero-badge-text">
+              <h4>4.9 Rating (12k+)</h4>
+              <p>Top Rated Designer Brand</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories Section -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-tag"><i class="fas fa-layer-group"></i> Curated Selections</span>
+        <h2 class="section-title">Explore Categories</h2>
+        <p class="section-subtitle">Discover handcrafted collections designed to complement your individual style.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="collections.html?cat=men" class="category-card reveal reveal-up delay-1">
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" alt="Men Collection" />
+          <div class="category-overlay">
+            <h3>Men's Collection</h3>
+            <p>Tailored Suits, Jackets & Casuals</p>
+            <span class="btn btn-glass" style="padding:6px 18px; font-size:0.8rem; width:fit-content;">Explore <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="collections.html?cat=women" class="category-card reveal reveal-up delay-2">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Women Collection" />
+          <div class="category-overlay">
+            <h3>Women's Collection</h3>
+            <p>Silk Dresses, Blazers & Knitwear</p>
+            <span class="btn btn-glass" style="padding:6px 18px; font-size:0.8rem; width:fit-content;">Explore <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="collections.html?cat=kids" class="category-card reveal reveal-up delay-3">
+          <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=800&q=80" alt="Kids Collection" />
+          <div class="category-overlay">
+            <h3>Kids' Collection</h3>
+            <p>Comfortable & Playful Apparel</p>
+            <span class="btn btn-glass" style="padding:6px 18px; font-size:0.8rem; width:fit-content;">Explore <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="collections.html?cat=accessories" class="category-card reveal reveal-up delay-4">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Accessories" />
+          <div class="category-overlay">
+            <h3>Accessories</h3>
+            <p>Bags, Watches & Sunglasses</p>
+            <span class="btn btn-glass" style="padding:6px 18px; font-size:0.8rem; width:fit-content;">Explore <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collection Products Grid (8 Items) -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-tag"><i class="fas fa-gem"></i> Handpicked Items</span>
+        <h2 class="section-title">Featured Collection</h2>
+        <p class="section-subtitle">Check out our trending bestsellers for the current season.</p>
+      </div>
+
+      <div class="products-grid" id="home-featured-products">
+        <!-- Rendered via JS -->
+      </div>
+
+      <div style="text-align: center; margin-top: 50px;" class="reveal reveal-up">
+        <a href="collections.html" class="btn btn-secondary">
+          <i class="fas fa-th-large"></i> View All 24+ Products
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Company Section -->
+  <section class="about-section">
+    <div class="container about-grid">
+      <div class="about-images reveal reveal-left">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="FashionAura Atelier" class="about-img-main" />
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80" alt="Craftsmanship" class="about-img-sub float-element" />
+      </div>
+
+      <div class="about-content reveal reveal-right">
+        <span class="section-tag"><i class="fas fa-award"></i> Our Legacy</span>
+        <h2 class="section-title">Crafting Tomorrow's Fashion Heritage</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 1.05rem;">
+          Founded with a commitment to uncompromised elegance and ethical craftsmanship, FashionAura blends modern aesthetics with timeless tailoring techniques.
+        </p>
+
+        <div class="about-features">
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+            <div class="feature-info">
+              <h4>Free Express Shipping</h4>
+              <p>On all international orders over $150.</p>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+            <div class="feature-info">
+              <h4>100% Sustainable Organic</h4>
+              <p>Eco-friendly certified materials.</p>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fas fa-rotate-left"></i></div>
+            <div class="feature-info">
+              <h4>30-Day Easy Returns</h4>
+              <p>Hassle-free instant exchanges.</p>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fas fa-headset"></i></div>
+            <div class="feature-info">
+              <h4>24/7 Dedicated Support</h4>
+              <p>Personal styling consultations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counter Section -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <h3 class="stat-number" data-target="15000">0</h3>
+        <p>Happy Global Customers</p>
+      </div>
+
+      <div class="stat-card">
+        <h3 class="stat-number" data-target="50000">0</h3>
+        <p>Orders Successfully Delivered</p>
+      </div>
+
+      <div class="stat-card">
+        <h3 class="stat-number" data-target="25">0</h3>
+        <p>Physical Flagship Outlets</p>
+      </div>
+
+      <div class="stat-card">
+        <h3 class="stat-number" data-target="100">0</h3>
+        <p>Designer Partner Brands</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-tag"><i class="fas fa-heart"></i> Client Impressions</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real experiences from style enthusiasts around the world.</p>
+      </div>
+
+      <div class="testimonial-cards">
+        <div class="testimonial-card reveal reveal-up delay-1">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"The quality of the silk evening blazer exceeded my highest expectations. Perfect fit, sublime tailoring, and fast delivery!"</p>
+          <div class="user-profile">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Sophia Vance" class="user-avatar" />
+            <div class="user-details">
+              <h4>Sophia Vance</h4>
+              <span>Fashion Stylist, New York</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-up delay-2">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"FashionAura's merino wool suit feels bespoke. Lightweight, breathable, and commands respect in the boardroom."</p>
+          <div class="user-profile">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Marcus Chen" class="user-avatar" />
+            <div class="user-details">
+              <h4>Marcus Chen</h4>
+              <span>Architect, London</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-up delay-3">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Outstanding customer care! I needed an exchange for a size adjustment, and it was handled seamlessly within 48 hours."</p>
+          <div class="user-profile">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="Elena Rostova" class="user-avatar" />
+            <div class="user-details">
+              <h4>Elena Rostova</h4>
+              <span>Creative Director, Paris</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-tag"><i class="fas fa-circle-question"></i> FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Find quick answers to common queries regarding ordering, shipping, and returns.</p>
+      </div>
+
+      <div class="faq-container reveal reveal-up">
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>What are your international shipping times?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-body">
+            Express shipping typically takes 3 to 5 business days for North America & Europe, and 5 to 7 business days for Asia and South America. Free tracking is included with all orders.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>How does your 30-day return policy work?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-body">
+            If you are not completely satisfied with your purchase, you can return unworn items in their original packaging within 30 days for a full refund or instant exchange.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>Are your clothing materials sustainably sourced?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-body">
+            Yes! We use GOTS-certified organic cotton, ethically harvested cashmere, recycled polyesters, and eco-friendly dyes to minimize our environmental footprint.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>Can I customize or request personal tailoring?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-body">
+            We offer bespoke alteration services at all our flagship outlets. For online orders, our fit consultation team is available via 24/7 live assistance.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box reveal reveal-zoom">
+        <span class="section-tag"><i class="fas fa-envelope"></i> Stay Updated</span>
+        <h2 style="font-size: 2.2rem; margin: 10px 0;">Subscribe to Aura Insider</h2>
+        <p style="color: var(--text-muted);">Get 15% off your first order plus early access to private sales & seasonal drops.</p>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to VIP Insider Club!', 'success'); this.reset();">
+          <input type="email" placeholder="Enter your email address..." required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-crown"></i></div>
+            <span>Fashion<span class="gradient-text">Aura</span></span>
+          </a>
+          <p>Redefining contemporary fashion with sustainable materials, modern cuts, and timeless luxury craftsmanship.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="collections.html?cat=women">Women's Wear</a>
+            <a href="collections.html?cat=men">Men's Apparel</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support & Policy</h4>
+          <div class="footer-links">
+            <a href="#">Size Guide</a>
+            <a href="#">Shipping & Delivery</a>
+            <a href="#">Returns & Exchanges</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Store Outlets</h4>
+          <div class="footer-links">
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> 5th Avenue, New York</p>
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> Regent Street, London</p>
+            <p><i class="fas fa-location-dot" style="color:var(--accent-purple); margin-right:6px;"></i> Champs-Élysées, Paris</p>
+            <p><i class="fas fa-phone" style="color:var(--accent-purple); margin-right:6px;"></i> +1 (800) 555-AURA</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FashionAura Co. All Rights Reserved. Designed with passion for luxury fashion.</p>
+        <div style="display:flex; gap:16px;">
+          <i class="fab fa-cc-visa" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-mastercard" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-apple-pay" style="font-size:1.5rem;"></i>
+          <i class="fab fa-cc-paypal" style="font-size:1.5rem;"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Communication Actions -->
+  <div class="floating-actions">
+    <a href="https://wa.me/15550199283" target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+18005552872" class="float-btn float-call" title="Call Us Now">
+      <i class="fas fa-phone"></i>
+    </a>
+    <button class="float-btn float-top" title="Back to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Cart Drawer Component -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag" style="color:var(--accent-purple); margin-right:8px;"></i> Shopping Bag</h3>
+      <button onclick="closeCartDrawer()" style="font-size:1.2rem;"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+      <!-- Items appended dynamically -->
+    </div>
+    <div class="cart-footer">
+      <div style="display:flex; justify-content:space-between; margin-bottom:16px; font-weight:700; font-size:1.1rem;">
+        <span>Subtotal:</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="showToast('Proceeding to Checkout Secure Gateway...', 'info');">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- Quick View Modal Container -->
+  <div class="modal-overlay" id="quick-view-modal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeQuickView()"><i class="fas fa-times"></i></button>
+      <div id="quick-view-content"></div>
+    </div>
+  </div>
+
+  <!-- Modal Backdrop Overlay -->
+  <div class="modal-overlay" id="modal-backdrop" onclick="closeCartDrawer(); closeQuickView();"></div>
+
+  <!-- JavaScript Files -->
+  <script src="js/app.js"></script>
+  <script src="js/animation.js"></script>
+  <script>
+    // Render 8 featured products on Home Page
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('home-featured-products');
+      if (container) {
+        const featuredItems = PRODUCTS_DATA.slice(0, 8);
+        container.innerHTML = featuredItems.map(p => createProductCardHTML(p)).join('');
+      }
+    });
+  </script>
+</body>
+</html>
